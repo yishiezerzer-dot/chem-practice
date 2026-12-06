@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="364.32" height="191.20" viewBox="-1.76 30.40 364.32 191.20" role="img" aria-label="Isopropyl alcohol: condensed formula CH3CH(OH)CH3 converted to a bond-line structure with the OH written out">
+<!-- t0b-isopropanol; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="-1.76" y="30.40" width="364.32" height="191.20" fill="#FFFFFF"/>
+<text x="95.00" y="107.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" fill="#1A1A1A">CH₃CH(OH)CH₃</text>
+<line x1="178.00" y1="100.00" x2="223.00" y2="100.00" stroke="#5F6B7A" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="232.00,100.00 223.00,104.50 223.00,95.50" fill="#5F6B7A"/>
+<line x1="262.00" y1="115.00" x2="291.44" y2="98.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="291.44" y1="98.00" x2="320.89" y2="115.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="291.44" y1="98.00" x2="291.44" y2="74.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="291.44" y="69.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#E00000">O</text>
+<text x="303.94" y="69.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="95.00" y="155.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#5F6B7A">condensed</text>
+<text x="295.44" y="155.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#5F6B7A">bond-line</text>
+<text x="190.00" y="190.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">isopropyl alcohol (propan-2-ol), C₃H₈O</text>
+</svg>

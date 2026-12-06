@@ -1,6 +1,6 @@
 {
  "meta": {
-  "note": "Organic readings. o-00-review holds the General Chemistry review half (O-T0a); the drawing-molecules half (O-T0b) will be appended as further sections. Pictures: same picture entries as on cards, in sections[].picture, sections[].pictures[] and worked/workedExamples[].picture."
+  "note": "Organic readings. o-00-review holds the General Chemistry review half (O-T0a); the drawing-molecules half (O-T0b) follows as further sections. Pictures: same picture entries as on cards, in sections[].picture, sections[].pictures[] and worked/workedExamples[].picture."
  },
  "readings": {
   "o-00-review": {
@@ -385,6 +385,230 @@
       "whyWrong": "A donor needs an H bonded directly to N, O or F. In CH₃OCH₃ and in acetone every H is on carbon, and a C–H bond is not polar enough.",
       "correct": "Look for O–H, N–H or F–H. Ethers and ketones can only accept hydrogen bonds, with the lone pairs on their O, for example from water."
      }
+    },
+    {
+     "id": "drawing-lewis-dash",
+     "heading": "Drawing molecules: Lewis structures and dash formulas",
+     "paragraphs": [
+      "Organic chemists draw the same molecule in several ways. Each way leaves out a little more detail, so it is faster to draw and easier to read, but every version describes exactly the same atoms and bonds. You need to read and draw all of them, and to switch from one to another.",
+      "A Lewis structure shows every atom and every bond. Each bond is a line: one line for a single bond, two for a double bond and three for a triple bond. Each lone pair is a pair of dots. Dots are used only for electrons that are not in bonds.",
+      "A dash formula also shows every atom, with every bond drawn as a line. Lone pairs are often left out of a dash formula, but they are still there. When a molecule has no lone pairs, as in an alkane, its Lewis structure and its dash formula look exactly the same.",
+      "The figure draws butane, C₄H₁₀, four ways. Its Lewis structure and its dash formula come out identical, because butane has no lone pairs: four carbons in a row, each with enough H atoms to make four bonds. The condensed formula and the bond-line structure are explained in the next two sections.",
+      "In a dash formula the angles on paper do not matter: a straight row of carbons and a bent one mean the same molecule. What counts is which atom is bonded to which (the connectivity).",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "picture": {"source": "sketch", "file": "t0b-butane-four-ways.svg", "smiles": "CCCC", "alt": "Butane drawn four ways: Lewis structure and dash formula (identical, since butane has no lone pairs), condensed formula and bond-line structure", "width": 491, "height": 341},
+     "workedExamples": [
+      {
+       "title": "Lewis structure and dash formula of methanol, CH₃OH",
+       "steps": [
+        "Connect the atoms: C is bonded to three H and to O, and O is bonded to the last H.",
+        "Draw each of the five bonds as a line: three C–H, one C–O and one O–H.",
+        "Count the electrons on O: O has 6 valence electrons. It uses 2 of them in its two bonds and keeps the other 4 as two lone pairs. C has four bonds and no lone pairs.",
+        "Lewis structure: the five lines plus two pairs of dots on O.",
+        "Dash formula: the same five lines. The lone pairs on O may be left out, so for methanol the two drawings differ only in the dots."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "drawing-condensed",
+     "heading": "Condensed formulas",
+     "paragraphs": [
+      "A condensed formula writes the molecule on one line, carbon by carbon, without the bond lines. Each carbon is written with the H atoms bonded to it right after it: CH₃, CH₂, CH or C. The carbons follow each other in the order of the chain.",
+      "Butane's condensed formula is CH₃CH₂CH₂CH₃: an end carbon with three H, two middle carbons with two H each, and another end carbon with three H. Repeated CH₂ groups may be collected with a subscript: CH₃(CH₂)₂CH₃ is the same molecule.",
+      "A group that branches off the chain is written in parentheses right after the carbon it is bonded to. In CH₃CH(OH)CH₃ the OH is bonded to the middle carbon, and in CH₃CH(CH₃)CH₂CH₃ a CH₃ branch is bonded to the second carbon. Identical groups on one carbon may be collected: (CH₃)₂CH– means two CH₃ groups on one CH.",
+      "Double and triple bonds between carbons are usually shown, as in CH₂=CHCH₃ and HC≡CCH₂CH₃. A C=O double bond is often written without its lines: in CH₃COCH₃ (acetone) the CO in the middle is a carbon with a double-bonded O, and CHO at the end of a chain is a carbon with one H and a double-bonded O.",
+      "To check a condensed formula, count the bonds to each carbon. There must be exactly four: the bonds to its H, to the carbons before and after it, and to any group in parentheses after it. A double bond counts as two.",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "workedExamples": [
+      {
+       "title": "Expand CH₃CH(OH)CH₃ into a dash formula",
+       "steps": [
+        "Split the formula into carbon groups: CH₃, CH(OH), CH₃. There are three carbons in a row.",
+        "C1 is CH₃: it is bonded to three H and to C2.",
+        "C2 is CH(OH): it is bonded to C1, to C3, to one H and to the OH group in the parentheses. The O is bonded to C2 and to its own H.",
+        "C3 is CH₃: it is bonded to three H and to C2.",
+        "Check: each carbon has four bonds (C1: 3 + 1, C2: 1 + 1 + 1 + 1, C3: 3 + 1), and the formula is C₃H₈O. This is isopropyl alcohol, drawn in bond-line form in the next section."
+       ]
+      },
+      {
+       "title": "Condense a four-carbon chain with a CH₃ branch on C2",
+       "steps": [
+        "Walk along the main chain from one end: C1, C2, C3, C4.",
+        "C1 has three H: CH₃.",
+        "C2 has one H, the branch and its two chain neighbours: write CH, then the branch in parentheses, CH(CH₃).",
+        "C3 has two H: CH₂. C4 has three H: CH₃.",
+        "Result: CH₃CH(CH₃)CH₂CH₃, 2-methylbutane. Collecting the two CH₃ groups on C2 gives (CH₃)₂CHCH₂CH₃, the same molecule."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "drawing-bond-line",
+     "heading": "Bond-line formulas",
+     "paragraphs": [
+      "A bond-line formula (also called a skeletal formula) is the fastest way to draw an organic molecule, and it is the one used most in this course. It keeps the carbon skeleton and every atom other than C and H, and leaves out the C and H symbols that you can work out yourself. Six rules cover it.",
+      "Rule 1, the zigzag: draw a chain of carbons as a zigzag, with about 120° between neighbouring lines. A real chain of tetrahedral carbons looks like this from the side (109.5° in space, drawn as 120° on paper), and the zigzag shows every carbon as a corner.",
+      "Rule 2, carbons: there is a carbon atom at every corner and at every line end, unless another atom symbol is written there. The C symbol itself is not written.",
+      "Rule 3, hydrogens on carbon: H atoms bonded to carbon are not drawn. Every carbon makes four bonds, so the number of H on a carbon is 4 minus the number of bonds drawn to it. A single line counts as one bond, a double line as two and a triple line as three. So a line end is a CH₃, a corner with two lines is a CH₂, a carbon with three lines is a CH, and a carbon with four lines has no H.",
+      "Rule 4, heteroatoms: every atom other than C and H (O, N, S, Cl, Br and the others, called heteroatoms) is always written with its symbol, and so is every H bonded to a heteroatom. An alcohol is drawn with OH at the end of a line, and an amine with NH or NH₂, never with a bare O or N that hides its H.",
+      "Rule 5, multiple bonds: a double bond is drawn as two parallel lines and a triple bond as three.",
+      "Rule 6, lone pairs: lone pairs on heteroatoms may be drawn as dots. When they are left out they are still there, and you should be able to add them: a neutral O with two bonds has two lone pairs, a neutral N with three bonds has one, and a Cl or Br with one bond has three.",
+      "To read a bond-line formula, go carbon by carbon: count the carbons, give each one enough H to reach four bonds, and add the heteroatoms as written. Adding them up gives the molecular formula.",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "workedExamples": [
+      {
+       "title": "Isopropyl alcohol: from CH₃CH(OH)CH₃ to a bond-line formula",
+       "steps": [
+        "Find the carbon chain in the condensed formula: CH₃, CH(OH), CH₃. Three carbons in a row.",
+        "Draw three carbons as a zigzag: two lines that meet at a corner. The two line ends are C1 and C3, and the corner is C2.",
+        "The OH is on C2, so draw a third line from the corner and write OH at its end. O is a heteroatom, so it is written, and so is its H.",
+        "Leave out every C symbol and every H on carbon.",
+        "Check the H on each carbon: C1 has one line, so 4 − 1 = 3 H. C2 has three lines, so 4 − 3 = 1 H. C3 has one line, so 3 H. With the H on O that makes 3 + 1 + 3 + 1 = 8 H, so C₃H₈O, as in the condensed formula."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-isopropanol.svg", "smiles": "CC(O)C", "alt": "Isopropyl alcohol: condensed formula CH3CH(OH)CH3 converted to a bond-line structure with the OH written out", "width": 364, "height": 191}
+      },
+      {
+       "title": "Find and number the main chain of 2-methylpentane",
+       "steps": [
+        "Count the carbons, one at every corner and line end: 6 in all. Three are line ends, two are corners with two lines, and one carbon has three lines (the branch point).",
+        "Find the main chain: the longest path from one line end to another that you can trace without lifting your pen or going back. Here it has 5 carbons, highlighted in the figure. The sixth carbon is a one-carbon branch, a methyl group (CH₃).",
+        "Number the main chain from the end nearer the branch, so that the branch gets the lowest number: the methyl is on C2. Numbered from the other end it would be on C4.",
+        "The name follows from the chain: pent- for the five carbons of the main chain and 2-methyl for the branch. Naming is taught in full in topic 2.",
+        "Add the H: C1, C5 and the branch carbon are line ends (3 H each), C3 and C4 have two lines (2 H each), and C2 has three lines (1 H): 3 + 1 + 2 + 2 + 3 + 3 = 14 H, so C₆H₁₄."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-2-methylpentane.svg", "smiles": "CC(C)CCC", "alt": "2-Methylpentane in bond-line form; the five-carbon main chain is highlighted and numbered, with a methyl group on carbon 2", "width": 297, "height": 241}
+      },
+      {
+       "title": "Acetone, CH₃COCH₃: drawing a C=O",
+       "steps": [
+        "The condensed formula has three carbons in a row, and the CO in the middle means the middle carbon carries a double-bonded O.",
+        "Draw the three carbons as a zigzag: two lines meeting at a corner.",
+        "From the middle corner draw a double line (two parallel lines) and write O at its end.",
+        "Add the lone pairs on O: O has 6 valence electrons, 2 of them are in the double bond, and the other 4 form two lone pairs.",
+        "Check the H: the middle carbon already has four bonds (two single lines and the double line), so it has no H. Each end carbon has one line, so 3 H. That gives C₃H₆O."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-acetone.svg", "smiles": "CC(C)=O", "alt": "Acetone in bond-line form with the C=O double bond and two lone pairs on oxygen", "width": 273, "height": 194}
+      },
+      {
+       "title": "Diethylamine, (CH₃CH₂)₂NH: drawing an N–H",
+       "steps": [
+        "The formula has two CH₃CH₂ (ethyl) groups on one N, and the N also carries one H.",
+        "Draw a zigzag of five atoms: C, C, N, C, C. The N sits at the middle corner and is written with its symbol.",
+        "N is a heteroatom, so its H is written too: draw a short line from N to H.",
+        "Add the lone pair on N: a neutral N with three bonds has one lone pair.",
+        "Check the H: each end carbon has one line (3 H), and each carbon next to N has two lines (2 H). With the H on N: 3 + 2 + 2 + 3 + 1 = 11 H, so C₄H₁₁N."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-diethylamine.svg", "smiles": "CCNCC", "alt": "Diethylamine in bond-line form with the N–H written out and the lone pair on nitrogen", "width": 320, "height": 170}
+      }
+     ],
+     "mistake": {
+      "wrong": "Leaving out the H on an O or an N in a bond-line drawing, for example drawing ethanol as a zigzag that ends in a bare O.",
+      "whyWrong": "Only the H atoms on carbon are left out. A line that ends in a bare O shows an O with only one bond, which is not ethanol.",
+      "correct": "Write every heteroatom together with its H: OH, NH, NH₂. Leave out only the H atoms on carbon."
+     }
+    },
+    {
+     "id": "drawing-rings",
+     "heading": "Rings in bond-line form",
+     "paragraphs": [
+      "In a ring compound the carbons form a closed loop. A cycloalkane is named after the alkane with the same number of carbons, with the prefix cyclo-: a ring of six carbons is cyclohexane, and a ring of five is cyclopentane.",
+      "In bond-line form a ring is drawn as a regular polygon: a hexagon for cyclohexane and a pentagon for cyclopentane. As in a chain, every corner is a carbon, and the H atoms on carbon are not drawn.",
+      "In a ring with no substituents every carbon has two ring bonds, so each one carries 2 H. Cyclohexane is C₆H₁₂ and cyclopentane is C₅H₁₀. A cycloalkane has 2 H fewer than the open-chain alkane with the same number of carbons (hexane is C₆H₁₄), because closing the ring uses one more C–C bond.",
+      "A substituent on a ring is drawn as a line from one corner, with its symbol written at the end if it is a heteroatom. The ring carbon that carries it has one H fewer.",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "workedExamples": [
+      {
+       "title": "Cyclohexane and cyclopentane: from Lewis structure to bond-line formula",
+       "steps": [
+        "Lewis structure of cyclohexane: six carbons in a ring, each bonded to its two ring neighbours and to two H. All 6 C and 12 H are drawn.",
+        "Remove the C symbols: each carbon becomes a corner of a hexagon.",
+        "Remove every H and every C–H line. Only the six ring lines remain.",
+        "Check: each corner has two lines, so 4 − 2 = 2 H on each carbon: 6 × 2 = 12 H, so C₆H₁₂.",
+        "Cyclopentane works the same way: five corners make a pentagon, with 5 × 2 = 10 H, so C₅H₁₀."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-cycloalkanes.svg", "smiles": "C1CCCCC1", "alt": "Cyclohexane and cyclopentane, each shown as a Lewis structure with all carbons and hydrogens, then as a bond-line ring", "width": 497, "height": 464}
+      },
+      {
+       "title": "Chlorocyclohexane, C₆H₁₁Cl",
+       "steps": [
+        "Start from the hexagon of cyclohexane.",
+        "Draw a line out from one corner and write Cl at its end. Cl is a heteroatom, so its symbol is always written.",
+        "Count the H: the carbon that carries Cl has three lines (two in the ring and one to Cl), so it has 1 H. The other five ring carbons have 2 H each.",
+        "Total: 1 + 5 × 2 = 11 H, so C₆H₁₁Cl.",
+        "Cl has one bond and three lone pairs. Like other lone pairs, they may be left out of a bond-line drawing."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-chlorocyclohexane.svg", "smiles": "ClC1CCCCC1", "alt": "Chlorocyclohexane in bond-line form: a cyclohexane ring with Cl on one carbon", "width": 264, "height": 160}
+      }
+     ]
+    },
+    {
+     "id": "drawing-triple-bonds",
+     "heading": "Triple bonds are drawn straight",
+     "paragraphs": [
+      "Each carbon of a C≡C triple bond has 2 electron groups: the other alkyne carbon and one more atom. So it is sp, and its two bonds point in opposite directions, 180° apart. The two sp carbons and the two atoms bonded to them lie on one straight line.",
+      "A bond-line drawing has to show this. Draw the triple bond as three parallel lines and keep going straight through it: the bond into the first sp carbon, the triple bond and the bond out of the second sp carbon make one straight line. The zigzag starts again only at the next sp³ carbon.",
+      "An alkyne carbon at the end of a chain is a line end, and its one H is not drawn: the triple line already gives it three bonds, so 4 − 3 = 1 H.",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "workedExamples": [
+      {
+       "title": "1-Butyne, HC≡CCH₂CH₃: right and wrong",
+       "steps": [
+        "C1, the end carbon, is bonded to C2 and to one H: 2 electron groups → sp, linear.",
+        "C2 is bonded to C1 and to C3: 2 electron groups → sp, linear. So H, C1, C2 and C3 lie on one straight line.",
+        "C3, the CH₂, has 4 electron groups → sp³, so the chain bends at C3, and C4 is drawn at the usual 120° angle.",
+        "Right drawing: the triple line C1≡C2 and the bond C2–C3 continue in one straight line. The H on C1 is not drawn, so C1 is a plain line end. The line turns only at C3, toward C4.",
+        "Wrong drawing: a zigzag through the triple bond puts a 120° corner at an sp carbon. Every atom and bond is still there, but the angle is wrong for an sp carbon, so the drawing is wrong.",
+        "Check the H: C1 has 3 bonds drawn (the triple line), so 1 H. C2 has 4 bonds, so 0 H. C3 has 2 H and C4 has 3 H. Total 6 H, so C₄H₆."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-1-butyne.svg", "smiles": "C#CCC", "alt": "1-Butyne: correct bond-line drawing with C≡C–C straight at 180 degrees, marked with a tick, next to a wrong bent version marked with a red cross", "width": 423, "height": 242}
+      }
+     ],
+     "mistake": {
+      "wrong": "Drawing a C≡C with a zigzag corner at one of its sp carbons, as if it were an ordinary chain.",
+      "whyWrong": "A corner shows a 120° angle at that carbon, but the two bonds of an sp carbon are 180° apart.",
+      "correct": "Draw the two sp carbons and the atoms bonded to them as one straight line, and bend the chain only at the next sp³ carbon."
+     }
+    },
+    {
+     "id": "drawing-wedge-dash",
+     "heading": "Wedges and dashes: drawing in 3D",
+     "paragraphs": [
+      "An sp³ carbon is tetrahedral: its four bonds point to the corners of a tetrahedron, about 109.5° apart. A flat drawing cannot show all four bonds in the plane of the page, so a convention shows which bonds come toward you and which go away from you.",
+      "A plain line is a bond in the plane of the page. A solid wedge is a bond that comes out of the page, toward the viewer: its narrow end is at the carbon and its wide end at the atom in front. A dashed wedge is a bond that goes behind the page, away from the viewer.",
+      "The usual way to draw a tetrahedral carbon is two plain bonds in the plane of the page, drawn as a V, and a wedge and a dash side by side on the other side of the carbon. Two bonds in the plane, one toward you and one away: those are the four corners of the tetrahedron.",
+      "The same convention works in a bond-line drawing, to show the 3D arrangement at one carbon of a chain. An H on that carbon is then often drawn on a wedge or a dash, even though H on carbon is normally left out, because its direction is part of the information.",
+      "In the book: Solomons 11e, section 1.7."
+     ],
+     "workedExamples": [
+      {
+       "title": "Bromochlorofluoromethane, CHBrClF",
+       "steps": [
+        "The carbon has 4 electron groups (Br, Cl, F and H, no lone pairs) → sp³, tetrahedral.",
+        "Draw the bonds to Br and Cl as plain lines: these two bonds lie in the plane of the page.",
+        "Draw F on a solid wedge: this bond points toward you, out of the page.",
+        "Draw H on a dashed wedge: this bond points away from you, behind the page.",
+        "Check: four bonds to C, two in the plane, one toward you and one away, which matches the four corners of a tetrahedron."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-bromochlorofluoromethane.svg", "smiles": "FC(Cl)Br", "alt": "Bromochlorofluoromethane: tetrahedral carbon with Br and Cl bonds in the page plane, F on a wedge toward the viewer and H on a dashed bond away", "width": 335, "height": 204}
+      },
+      {
+       "title": "2-Butanol with a wedge and a dash",
+       "steps": [
+        "Draw the four-carbon zigzag of butane and find C2, the second carbon.",
+        "C2 carries four different groups: OH, H, the CH₃ of C1, and the CH₂CH₃ made of C3 and C4.",
+        "The two chain bonds at C2 lie in the plane of the page, as plain lines.",
+        "Draw the OH on a wedge (toward you) and the H on C2 on a dash (away from you). This H is drawn because its direction is part of the information.",
+        "The (R) label in the figure names this 3D arrangement. R and S are taught in topic 5."
+       ],
+       "picture": {"source": "sketch", "file": "t0b-2-butanol.svg", "smiles": "C[C@@H](O)CC", "alt": "2-Butanol in bond-line form with the OH on a wedge and the H on a dashed bond at carbon 2", "width": 308, "height": 185}
+      }
+     ]
     }
    ]
   }

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="296.64" height="241.28" viewBox="36.48 27.36 296.64 241.28" role="img" aria-label="2-Methylpentane in bond-line form; the five-carbon main chain is highlighted and numbered, with a methyl group on carbon 2">
+<!-- t0b-2-methylpentane; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="36.48" y="27.36" width="296.64" height="241.28" fill="#FFFFFF"/>
+<polyline points="110.00,80.00 139.44,97.00 168.89,80.00 198.33,97.00 227.78,80.00" fill="none" stroke="#A9CDF7" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="110.00" y1="80.00" x2="139.44" y2="97.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="139.44" y1="97.00" x2="168.89" y2="80.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="168.89" y1="80.00" x2="198.33" y2="97.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="198.33" y1="97.00" x2="227.78" y2="80.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="139.44" y1="97.00" x2="139.44" y2="131.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="97.00" y="74.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#5F6B7A">1</text>
+<text x="139.44" y="78.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#5F6B7A">2</text>
+<text x="168.89" y="66.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#5F6B7A">3</text>
+<text x="198.33" y="78.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#5F6B7A">4</text>
+<text x="227.78" y="66.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#5F6B7A">5</text>
+<line x1="70.00" y1="170.00" x2="96.00" y2="170.00" stroke="#A9CDF7" stroke-width="11" stroke-linecap="round"/>
+<text x="110.00" y="175.00" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">main chain: 5 C (pentane)</text>
+<text x="110.00" y="201.00" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">methyl (CH₃) on C2</text>
+<text x="180.00" y="237.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">2-methylpentane, C₆H₁₄</text>
+</svg>

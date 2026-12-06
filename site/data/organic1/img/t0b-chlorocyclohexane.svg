@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="263.68" height="160.16" viewBox="8.16 36.48 263.68 160.16" role="img" aria-label="Chlorocyclohexane in bond-line form: a cyclohexane ring with Cl on one carbon">
+<!-- t0b-chlorocyclohexane; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="8.16" y="36.48" width="263.68" height="160.16" fill="#FFFFFF"/>
+<line x1="154.00" y1="95.00" x2="137.00" y2="124.44" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="137.00" y1="124.44" x2="103.00" y2="124.44" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="103.00" y1="124.44" x2="86.00" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="86.00" y1="95.00" x2="103.00" y2="65.56" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="103.00" y1="65.56" x2="137.00" y2="65.56" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="137.00" y1="65.56" x2="154.00" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="154.00" y1="95.00" x2="177.00" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="188.00" y="100.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#007A00">Cl</text>
+<text x="140.00" y="165.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">chlorocyclohexane, C₆H₁₁Cl</text>
+</svg>

@@ -182,5 +182,93 @@
  {
   "he": "קוטבי אפרוטי",
   "en": "polar aprotic"
+ },
+ {
+  "he": "נוסחה מבנית מלאה",
+  "en": "dash formula"
+ },
+ {
+  "he": "נוסחה מבנית מקוצרת",
+  "en": "condensed formula"
+ },
+ {
+  "he": "נוסחת שלד",
+  "en": "skeletal formula"
+ },
+ {
+  "he": "הסתעפות",
+  "en": "branch"
+ },
+ {
+  "he": "נקודת ההסתעפות",
+  "en": "branch point"
+ },
+ {
+  "he": "קבוצת מתיל",
+  "en": "methyl group"
+ },
+ {
+  "he": "הטרואטום",
+  "en": "heteroatom"
+ },
+ {
+  "he": "זיגזג",
+  "en": "zigzag"
+ },
+ {
+  "he": "פינה",
+  "en": "corner"
+ },
+ {
+  "he": "קצה קו",
+  "en": "line end"
+ },
+ {
+  "he": "ציקלואלקן",
+  "en": "cycloalkane"
+ },
+ {
+  "he": "אלקאן",
+  "en": "alkane"
+ },
+ {
+  "he": "קבוצת אלדהיד",
+  "en": "aldehyde"
+ },
+ {
+  "he": "טריז מלא",
+  "en": "wedge"
+ },
+ {
+  "he": "טריז מקווקו",
+  "en": "dash"
+ },
+ {
+  "he": "קו רגיל",
+  "en": "plain line"
+ },
+ {
+  "he": "מישור הדף",
+  "en": "plane of the page"
+ },
+ {
+  "he": "טטראהדר",
+  "en": "tetrahedron"
+ },
+ {
+  "he": "קשר כפול",
+  "en": "double bond"
+ },
+ {
+  "he": "קשר משולש",
+  "en": "triple bond"
+ },
+ {
+  "he": "קשר יחיד",
+  "en": "single bond"
+ },
+ {
+  "he": "טבעת",
+  "en": "ring"
  }
 ]

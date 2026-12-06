@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="273.44" height="194.24" viewBox="2.72 34.40 273.44 194.24" role="img" aria-label="Acetone in bond-line form with the C=O double bond and two lone pairs on oxygen">
+<!-- t0b-acetone; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="2.72" y="34.40" width="273.44" height="194.24" fill="#FFFFFF"/>
+<line x1="110.00" y1="125.00" x2="139.44" y2="108.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="139.44" y1="108.00" x2="168.89" y2="125.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="136.39" y1="108.00" x2="136.39" y2="84.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="142.49" y1="108.00" x2="142.49" y2="84.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="139.44" y="79.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#E00000">O</text>
+<circle cx="149.59" cy="64.57" r="2.15" fill="#E00000"/>
+<circle cx="152.69" cy="69.93" r="2.15" fill="#E00000"/>
+<circle cx="126.20" cy="69.93" r="2.15" fill="#E00000"/>
+<circle cx="129.30" cy="64.57" r="2.15" fill="#E00000"/>
+<text x="139.44" y="172.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">acetone (propanone), C₃H₆O</text>
+<text x="139.44" y="197.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#5F6B7A">C=O, two lone pairs on O</text>
+</svg>

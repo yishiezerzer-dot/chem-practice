@@ -365,6 +365,274 @@
   "ref": "2.13",
   "reviewed": false,
   "picture_check": {"status": "none", "checked_by": null, "date": null, "note": "No pictures on this card."}
+ },
+ {
+  "id": "o-0-q11",
+  "topic": "o-00-review",
+  "type": "notebook",
+  "q": "In your notebook, draw pentan-2-ol, CH₃CH(OH)CH₂CH₂CH₃, as a bond-line structure.",
+  "answer": "pentan-2-ol · C₅H₁₂O",
+  "answer_image": {"source": "auto", "file": "o-0-q11-a.svg", "smiles": "CC(O)CCC", "alt": "Bond-line structure of pentan-2-ol: a five-carbon zigzag with OH on the second carbon", "width": 162, "height": 96},
+  "steps": [
+   "Find the chain in the condensed formula: CH₃, CH(OH), CH₂, CH₂, CH₃. Five carbons in a row.",
+   "Draw a zigzag of five carbons: four lines, with line ends at C1 and C5.",
+   "The OH is on C2, the first corner: draw a line from it and write OH at the end, H included.",
+   "Leave out the C symbols and every H on carbon.",
+   "Check the H: C1 and C5 have 3 H each, C2 has 1 H, C3 and C4 have 2 H each, and there is 1 H on O: 3 + 1 + 2 + 2 + 3 + 1 = 12, so C₅H₁₂O."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q12",
+  "topic": "o-00-review",
+  "type": "notebook",
+  "q": "This bond-line structure shows 3-methylhexane. In your notebook, write its condensed formula.",
+  "q_image": {"source": "auto", "file": "o-0-q12-q.svg", "smiles": "CCC(C)CCC", "alt": "Bond-line structure: a six-carbon zigzag with a one-carbon branch on the third carbon", "width": 192, "height": 96},
+  "answer": "CH₃CH₂CH(CH₃)CH₂CH₂CH₃",
+  "answer_image": {"source": "auto", "file": "o-0-q12-q.svg", "smiles": "CCC(C)CCC", "alt": "The same bond-line structure of 3-methylhexane, to check the condensed formula carbon by carbon: a six-carbon chain with a methyl branch on carbon 3", "width": 192, "height": 96},
+  "steps": [
+   "Find the main chain: the longest path from one line end to another has 6 carbons. The seventh carbon is a one-carbon branch.",
+   "Number the chain from the end nearer the branch: the branch is on C3.",
+   "Write each chain carbon with its H: C1 is a line end (CH₃), C2 has two lines (CH₂), C3 has three lines (CH), C4 and C5 have two lines (CH₂), and C6 is a line end (CH₃).",
+   "Put the branch in parentheses right after C3: CH(CH₃).",
+   "Result: CH₃CH₂CH(CH₃)CH₂CH₂CH₃, C₇H₁₆. Written from the other end, CH₃CH₂CH₂CH(CH₃)CH₂CH₃ is also correct."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q13",
+  "topic": "o-00-review",
+  "type": "notebook",
+  "q": "This is methylcyclohexane in bond-line form. In your notebook, draw its full Lewis structure, with every C, every H and every bond as a line.",
+  "q_image": {"source": "auto", "file": "o-0-q13-q.svg", "smiles": "CC1CCCCC1", "alt": "Bond-line structure: a six-membered ring with a one-carbon branch on one corner", "width": 133, "height": 113},
+  "answer": "C₇H₁₄",
+  "answer_image": {"source": "sketch", "file": "t0b-q13-lewis-methylcyclohexane.svg", "smiles": "CC1CCCCC1", "alt": "Lewis structure of methylcyclohexane: a ring of six carbons with a CH₃ group on one ring carbon, every C–H bond drawn as a line, 7 C and 14 H, no lone pairs"},
+  "steps": [
+   "Count the carbons: six ring corners plus the line end of the branch, 7 carbons.",
+   "Draw the ring with all six C symbols, and the seventh C bonded to one ring carbon.",
+   "Give each carbon H atoms until it has four bonds: the branch carbon (CH₃) gets 3 H, the ring carbon that carries it gets 1 H, and the other five ring carbons get 2 H each.",
+   "Draw every bond as a line: 7 C–C bonds and 14 C–H bonds.",
+   "There are no heteroatoms, so there are no lone pairs and no dots. Total: 3 + 1 + 5 × 2 = 14 H, so C₇H₁₄."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b: the question picture is an automatic RDKit picture, not yet checked. The answer picture is a Chem Sketcher sketch not drawn yet (RDKit cannot draw the explicit H atoms)."}
+ },
+ {
+  "id": "o-0-q14",
+  "topic": "o-00-review",
+  "type": "notebook",
+  "q": "In your notebook, draw butanone, CH₃COCH₂CH₃, as a bond-line structure, with the lone pairs on O.",
+  "answer": "butanone · C₄H₈O",
+  "answer_image": {"source": "auto", "file": "o-0-q14-a.svg", "smiles": "CCC(C)=O", "alt": "Bond-line structure of butanone: a four-carbon zigzag with a double-bonded O on the second carbon. This computer drawing leaves out the two lone pairs on O.", "width": 120, "height": 130},
+  "steps": [
+   "Find the chain: CH₃, CO, CH₂, CH₃. Four carbons, and the CO means that C2 carries a double-bonded O.",
+   "Draw a zigzag of four carbons: three lines.",
+   "From C2 draw a double line and write O at its end.",
+   "Add two lone pairs on O: O has 6 valence electrons, 2 are in the double bond, and the other 4 form two lone pairs. The answer picture leaves them out, but your drawing should show them as two pairs of dots on O.",
+   "Check the H: C1 has 3 H, C2 has 0 H (two lines plus the double line make four bonds), C3 has 2 H and C4 has 3 H: 8 H, so C₄H₈O."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q15",
+  "topic": "o-00-review",
+  "type": "notebook",
+  "q": "In your notebook, draw 1-chloro-2-butyne, ClCH₂C≡CCH₃, as a bond-line structure. Keep the atoms around the triple bond in a straight line.",
+  "answer": "1-chloro-2-butyne · C₄H₅Cl",
+  "answer_image": {"source": "auto", "file": "o-0-q15-a.svg", "smiles": "ClCC#CC", "alt": "Bond-line structure of 1-chloro-2-butyne: Cl bonded to C1 at an angle, then C1, the C2≡C3 triple bond and C4 in one straight line", "width": 164, "height": 80},
+  "steps": [
+   "Find the chain: Cl, CH₂, C≡C, CH₃. Four carbons, with Cl on C1 and the triple bond between C2 and C3.",
+   "C2 and C3 each have 2 electron groups, so both are sp. So C1, C2, C3 and C4 must lie on one straight line.",
+   "Draw C1 to C4 as one straight line, with the C2≡C3 part as three parallel lines.",
+   "C1 is sp³, so the bond to Cl leaves C1 at an angle (about 120° on paper). Write Cl at its end.",
+   "Check the H: C1 has two bonds drawn (to Cl and to C2), so 2 H. C2 and C3 have four bonds each (a single and a triple), so 0 H. C4 is a line end, so 3 H. Total 5 H: C₄H₅Cl."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q16",
+  "topic": "o-00-review",
+  "type": "mc",
+  "q": "This bond-line structure shows an isomer of C₅H₁₂. What is its condensed formula?",
+  "q_image": {"source": "auto", "file": "o-0-q16-q.svg", "smiles": "CC(C)CC", "alt": "Bond-line structure: a four-carbon zigzag with a one-carbon branch on the second carbon", "width": 133, "height": 96},
+  "choices": [
+   {
+    "text": "(CH₃)₂CHCH₂CH₃",
+    "why": "Right. The longest chain has 4 carbons, with a CH₃ branch on C2. C2 carries two CH₃ groups (C1 and the branch), one H and C3, which gives (CH₃)₂CH, followed by CH₂ and CH₃."
+   },
+   {
+    "text": "CH₃CH₂CH₂CH₂CH₃",
+    "why": "This is pentane, an unbranched chain of five carbons. The drawing has a branch: one carbon has three lines."
+   },
+   {
+    "text": "C(CH₃)₄",
+    "why": "This is 2,2-dimethylpropane: one central carbon bonded to four CH₃ groups. In the drawing no carbon has four lines. The branch point has three."
+   },
+   {
+    "text": "(CH₃)₂CHCH₂CH₂CH₃",
+    "why": "This has one CH₂ too many: it is 2-methylpentane, C₆H₁₄. Count the corners and line ends: the drawing has 5 carbons."
+   }
+  ],
+  "right": 0,
+  "answer": "(CH₃)₂CHCH₂CH₃",
+  "steps": [
+   "Count the carbons: 5 (three line ends, one corner with two lines and one carbon with three lines).",
+   "The longest chain has 4 carbons, and the fifth is a CH₃ branch on C2.",
+   "Write each carbon with its H: C2 has three lines, so it is a CH carrying two CH₃ groups: (CH₃)₂CH.",
+   "C3 has two lines (CH₂) and C4 is a line end (CH₃): (CH₃)₂CHCH₂CH₃, which is 2-methylbutane, C₅H₁₂."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q17",
+  "topic": "o-00-review",
+  "type": "mc",
+  "q": "What is the name of this compound?",
+  "q_image": {"source": "auto", "file": "o-0-q17-q.svg", "smiles": "OC1CCCC1", "alt": "Bond-line structure: a five-membered ring with OH on one corner", "width": 128, "height": 102},
+  "choices": [
+   {
+    "text": "cyclopentanol",
+    "why": "Right. The ring has five carbons (a pentagon), so the parent is cyclopentane, and the OH makes it an alcohol: cyclopentanol. The carbon with the OH is C1, so no number is needed."
+   },
+   {
+    "text": "cyclohexanol",
+    "why": "Cyclohexanol has a six-membered ring (a hexagon). Count the corners: this ring has five."
+   },
+   {
+    "text": "pentan-1-ol",
+    "why": "Pentan-1-ol is an open chain of five carbons with OH at the end, C₅H₁₂O. Here the five carbons form a closed ring, which needs the prefix cyclo-."
+   },
+   {
+    "text": "cyclopentane",
+    "why": "Cyclopentane is the ring with no substituents. The OH group must appear in the name, as the ending -ol."
+   }
+  ],
+  "right": 0,
+  "answer": "cyclopentanol",
+  "steps": [
+   "Count the corners of the ring: five, so the ring is cyclopentane.",
+   "The OH on one corner makes the compound an alcohol: the final -e of cyclopentane becomes -ol.",
+   "The carbon with the OH is C1, and with only one group no number is needed: cyclopentanol, C₅H₁₀O."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q18",
+  "topic": "o-00-review",
+  "type": "mc",
+  "q": "Which bond-line structure is propylamine, CH₃CH₂CH₂NH₂?",
+  "choices": [
+   {
+    "image": {"source": "auto", "file": "o-0-q18-1.svg", "smiles": "CCCN", "alt": "Bond-line structure: a three-carbon zigzag with NH₂ at one end", "width": 133, "height": 80},
+    "why": "Right. Three carbons in a row with NH₂ on an end carbon: CH₃CH₂CH₂NH₂, propylamine."
+   },
+   {
+    "image": {"source": "auto", "file": "o-0-q18-2.svg", "smiles": "CC(C)N", "alt": "Bond-line structure: a three-carbon chain with NH₂ on the middle carbon", "width": 120, "height": 96},
+    "why": "This is isopropylamine, (CH₃)₂CHNH₂. The NH₂ is on the middle carbon, not on an end carbon."
+   },
+   {
+    "image": {"source": "auto", "file": "o-0-q18-3.svg", "smiles": "CCNC", "alt": "Bond-line structure: two carbons, then an NH, then one more carbon", "width": 133, "height": 80},
+    "why": "This is N-methylethanamine, CH₃CH₂NHCH₃. The N sits inside the chain, bonded to two carbons and one H. In propylamine the N is at the end and carries two H."
+   },
+   {
+    "image": {"source": "auto", "file": "o-0-q18-4.svg", "smiles": "CN(C)C", "alt": "Bond-line structure: an N bonded to three one-carbon groups", "width": 120, "height": 96},
+    "why": "This is trimethylamine, (CH₃)₃N. The N is bonded to three carbons and has no H."
+   }
+  ],
+  "right": 0,
+  "answer": "CH₃CH₂CH₂NH₂",
+  "steps": [
+   "Propylamine, CH₃CH₂CH₂NH₂, is a chain of three carbons with NH₂ on an end carbon.",
+   "All four drawings are C₃H₉N, so the formula does not decide. Look at how the carbons are connected and where the N is.",
+   "The number of H written on N tells you how many carbons it is bonded to: NH₂ means one carbon, NH means two, and a bare N means three.",
+   "Only one drawing has three carbons in a row ending in NH₂."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b automatic RDKit picture, not yet checked by Chem Sketcher."}
+ },
+ {
+  "id": "o-0-q19",
+  "topic": "o-00-review",
+  "type": "mc",
+  "q": "Which drawing of 2-pentyne, CH₃C≡CCH₂CH₃, has a mistake?",
+  "choices": [
+   {
+    "image": {"source": "sketch", "file": "t0b-card9-A.svg", "smiles": "CC#CCC", "alt": "2-pentyne drawing", "width": 176, "height": 109},
+    "why": "Correct. C1, C2, C3 and C4 are on one straight line through the triple bond, and C5 is at 120° from C4. The whole molecule is only tilted, which does not change it."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card9-B.svg", "smiles": "CC#CCC", "alt": "2-pentyne drawing", "width": 176, "height": 109},
+    "why": "Correct. This is the same drawing flipped top to bottom: the straight line C1–C2≡C3–C4 and the 120° turn at C4 are still there."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card9-C.svg", "smiles": "CC#CCC", "alt": "2-pentyne drawing", "width": 176, "height": 109},
+    "why": "Correct. This is the drawing mirrored left to right: the triple bond is still straight with its neighbours, and the chain turns only at C4."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card9-D.svg", "smiles": "CC#CCC", "alt": "2-pentyne drawing", "width": 176, "height": 109},
+    "why": "This drawing has the mistake. The chain zigzags through C2 and C3, which shows 120° angles at the sp carbons. All the atoms are there (it is still C₅H₈), but the two bonds of an sp carbon are 180° apart, so C1–C2≡C3–C4 must be one straight line."
+   }
+  ],
+  "right": 3,
+  "answer": "C–C≡C–C: 180°",
+  "steps": [
+   "C2 and C3 each have 2 electron groups, so both are sp, and the two bonds of each are 180° apart.",
+   "So C1, C2, C3 and C4 lie on one straight line. C4 is sp³, so the chain turns at C4 toward C5.",
+   "Turning, flipping or mirroring a drawing does not change the molecule, so three of the drawings show the same, correct 2-pentyne.",
+   "The drawing with corners at C2 and C3 shows the triple bond bent. It has the right atoms but the wrong geometry."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b Chem Sketcher choice drawings, not yet approved by Yishi."}
+ },
+ {
+  "id": "o-0-q20",
+  "topic": "o-00-review",
+  "type": "mc",
+  "q": "Which drawing of propanal, CH₃CH₂CHO, has a mistake?",
+  "choices": [
+   {
+    "image": {"source": "sketch", "file": "t0b-card10-A.svg", "smiles": "CCC=O", "alt": "propanal drawing", "width": 202, "height": 135},
+    "why": "Correct. A full Lewis structure: every atom, every bond as a line, and two lone pairs on O. The CHO carbon has one H, a bond to C2 and a double bond to O: four bonds."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card10-B.svg", "smiles": "CCC=O", "alt": "propanal drawing", "width": 202, "height": 135},
+    "why": "Correct. CH₃CH₂CHO is the condensed formula of propanal: the CHO at the end is a carbon with one H and a double-bonded O."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card10-C.svg", "smiles": "O=[CH2]CC", "alt": "propanal drawing", "width": 202, "height": 135},
+    "why": "This drawing has the mistake. The CHO carbon has two H here, plus the bond to C2 and the double bond to O: five bonds. Carbon makes four, so the aldehyde carbon carries only one H."
+   },
+   {
+    "image": {"source": "sketch", "file": "t0b-card10-D.svg", "smiles": "CCC=O", "alt": "propanal drawing", "width": 202, "height": 135},
+    "why": "Correct. A bond-line formula: two lines for the chain and a double line to O, with the aldehyde H written out. Writing that H is optional, and it is not a mistake."
+   }
+  ],
+  "right": 2,
+  "answer": "CH₃CH₂CHO",
+  "steps": [
+   "Propanal, CH₃CH₂CHO, is C₃H₆O: three carbons in a row, and the end carbon C1 is bonded to one H and double-bonded to O.",
+   "Count the bonds to every carbon in each drawing. A double bond counts as two.",
+   "A Lewis structure, a condensed formula and a bond-line formula can all be correct: they show the same molecule with more or less detail.",
+   "The drawing whose CHO carbon carries two H gives that carbon five bonds (C–C, two C–H and C=O), which carbon cannot have."
+  ],
+  "ref": "1.7",
+  "reviewed": false,
+  "picture_check": {"status": "unchecked", "checked_by": null, "date": null, "note": "O-T0b Chem Sketcher choice drawings, not yet approved by Yishi."}
  }
  ]
 }

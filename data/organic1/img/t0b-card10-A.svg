@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="202.40" height="135.20" viewBox="23.20 32.48 202.40 135.20" role="img" aria-label="Card 10 option A: a drawing of a three-carbon carbonyl compound">
+<!-- t0b-card10-A; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="23.20" y="32.48" width="202.40" height="135.20" fill="#FFFFFF"/>
+<line x1="100.00" y1="100.00" x2="114.00" y2="100.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="134.00" y1="100.00" x2="148.00" y2="100.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="168.00" y1="96.95" x2="182.00" y2="96.95" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="168.00" y1="103.05" x2="182.00" y2="103.05" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="80.00" y1="100.00" x2="63.50" y2="100.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="90.00" y1="90.00" x2="90.00" y2="73.50" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="90.00" y1="110.00" x2="90.00" y2="126.50" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="124.00" y1="90.00" x2="124.00" y2="73.50" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="124.00" y1="110.00" x2="124.00" y2="126.50" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="158.00" y1="110.00" x2="158.00" y2="126.50" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="90.00" y="105.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">C</text>
+<text x="124.00" y="105.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">C</text>
+<text x="158.00" y="105.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">C</text>
+<text x="192.00" y="105.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#E00000">O</text>
+<text x="56.00" y="105.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="90.00" y="71.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="90.00" y="139.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="124.00" y="71.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="124.00" y="139.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<text x="158.00" y="139.60" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A">H</text>
+<circle cx="188.90" cy="86.50" r="2.15" fill="#E00000"/>
+<circle cx="195.10" cy="86.50" r="2.15" fill="#E00000"/>
+<circle cx="195.10" cy="113.50" r="2.15" fill="#E00000"/>
+<circle cx="188.90" cy="113.50" r="2.15" fill="#E00000"/>
+</svg>

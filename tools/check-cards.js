@@ -450,8 +450,9 @@ for (const [rule, name, mutate] of hcases) {
   }
   { // a sketch picture may be wider than 296 (must be accepted), also nested inside a reading; reading pictures are found anywhere
     const wide = { source: 'sketch', file: 'wide.svg', smiles: 'CC', alt: 'a', width: 806, height: 331 }, wctx = { ...okCtx, imgState: () => 'ok', svgSize: (d, f) => f === 'wide.svg' ? { width: 806, height: 331 } : null };
-    const b = clone(org.cards); find(b, 'mc').q_image = { ...wide };
-    const accepted = !checkCourse(org.course, b, org.topics, wctx, new Map()).some(x => x.rule === 'picture-size');
+    const card = find(clone(org.cards), 'mc'); card.q_image = { ...wide };
+    // only the changed card: wctx says every file exists, so a real pending sketch elsewhere would look like a size error
+    const accepted = !checkCourse(org.course, [card], org.topics, wctx, new Map()).some(x => x.rule === 'picture-size');
     const nested = { readings: { 'o-x': { sections: [{ id: 's1', pictures: [{ ...wide }], worked: { picture: { ...wide } }, workedExamples: [{ picture: { ...wide } }] }] } } };
     const rp = checkReadingPictures(nested, org.course.dir, wctx), found = findPictures(nested, '', []).length;
     const ok1 = accepted && rp.length === 0 && found === 3;

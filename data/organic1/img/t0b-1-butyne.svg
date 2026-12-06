@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="423.04" height="241.60" viewBox="-4.32 21.92 423.04 241.60" role="img" aria-label="1-Butyne: correct bond-line drawing with C≡C–C straight at 180 degrees, marked with a tick, next to a wrong bent version marked with a red cross">
+<!-- t0b-1-butyne; original Chem Sketcher drawing; encoding=UTF-8 -->
+<rect x="-4.32" y="21.92" width="423.04" height="241.60" fill="#FFFFFF"/>
+<line x1="62.00" y1="95.00" x2="96.00" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="62.00" y1="91.80" x2="96.00" y2="91.80" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="62.00" y1="98.20" x2="96.00" y2="98.20" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="96.00" y1="95.00" x2="130.00" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="130.00" y1="95.00" x2="147.00" y2="124.44" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="96.00" y="79.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#5F6B7A">180°</text>
+<text x="62.00" y="172.00" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E7B34">✓</text>
+<text x="74.00" y="172.00" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E7B34">correct</text>
+<text x="102.00" y="197.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#1A1A1A">C≡C–C straight (180°)</text>
+<line x1="272.00" y1="112.00" x2="301.44" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="270.40" y1="109.23" x2="299.84" y2="92.23" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="273.60" y1="114.77" x2="303.04" y2="97.77" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="301.44" y1="95.00" x2="330.89" y2="112.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<line x1="330.89" y1="112.00" x2="360.33" y2="95.00" stroke="#1A1A1A" stroke-width="2.0" stroke-linecap="butt"/>
+<text x="303.44" y="83.00" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#C62828">✗</text>
+<text x="286.17" y="172.00" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#C62828">✗</text>
+<text x="298.17" y="172.00" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#C62828">wrong</text>
+<text x="316.17" y="197.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#1A1A1A">bent at the sp carbon</text>
+<line x1="220.00" y1="50.00" x2="220.00" y2="205.00" stroke="#E3E6EA" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="220.00" y="232.00" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1A1A1A">1-butyne, C₄H₆</text>
+</svg>
